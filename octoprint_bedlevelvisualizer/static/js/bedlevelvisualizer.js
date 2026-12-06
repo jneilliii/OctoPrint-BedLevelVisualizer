@@ -293,8 +293,7 @@ $(function () {
 					displaylogo: false,
 					showEditInChartStudio: true,
 					responsive: true,
-					plotlyServerURL: "https://chart-studio.plotly.com",
-					modeBarButtonsToRemove: ['resetCameraDefault3d'],
+					modeBarButtonsToRemove: ['resetCameraDefault3d', 'sendChartToCloud'],
 					modeBarButtonsToAdd: [{
 						name: 'Move Nozzle',
 						icon: Plotly.Icons.autoscale,
